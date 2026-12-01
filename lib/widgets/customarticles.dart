@@ -8,7 +8,7 @@ import 'package:provider/provider.dart';
 class CustomArticles extends StatelessWidget {
   final ArticleModel articles;
   CustomArticles({super.key, required this.articles});
-
+  //push
   @override
   Widget build(BuildContext context) {
     var objProvider = context.read<ArticleProvider>();
