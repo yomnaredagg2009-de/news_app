@@ -4,6 +4,7 @@ import 'package:news_app/providers/article_provider.dart';
 import 'package:news_app/screens/details_page.dart';
 import 'package:provider/provider.dart';
 
+//test
 class CustomArticles extends StatelessWidget {
   final ArticleModel articles;
   CustomArticles({super.key, required this.articles});
